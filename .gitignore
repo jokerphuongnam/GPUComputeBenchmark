@@ -1,0 +1,192 @@
+# =============================================================================
+# .gitignore — GPUComputeBench
+# =============================================================================
+
+
+# -----------------------------------------------------------------------------
+# Xcode
+# -----------------------------------------------------------------------------
+
+# User-specific workspace state (window layout, breakpoints, etc.)
+xcuserdata/
+*.xcuserdatad/
+*.xcuserstate
+
+# Per-workspace user data inside .xcworkspace bundles
+*.xcworkspace/xcuserdata/
+
+# Xcode scheme management (auto-regenerated per machine)
+*.xcscheme
+xcschememanagement.plist
+
+# Xcode crash logs
+*.crash
+
+# Playground output files
+timeline.xctimeline
+playground.xcworkspace
+
+
+# -----------------------------------------------------------------------------
+# Build Artifacts
+# -----------------------------------------------------------------------------
+
+# Xcode derived data (build products, indexes, logs)
+DerivedData/
+
+# Generic build output directories
+build/
+Build/
+
+# iOS app archives and distribution packages
+*.ipa
+*.xcarchive
+
+# Debug symbol bundles
+*.dSYM
+*.dSYM.zip
+
+# Compiled object files and static libraries
+*.o
+*.a
+*.d
+
+
+# -----------------------------------------------------------------------------
+# Swift Package Manager
+# -----------------------------------------------------------------------------
+
+# SPM build directory
+.build/
+
+# Generated Xcode project from SPM (if using `swift package generate-xcodeproj`)
+*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+
+# SPM local overrides
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+
+# Package.resolved is intentionally committed for apps (it pins dependency
+# versions) but should be omitted for libraries. Uncomment the line below
+# if this project is published as a library:
+# Package.resolved
+
+
+# -----------------------------------------------------------------------------
+# CocoaPods
+# -----------------------------------------------------------------------------
+
+# Pod installation products (uncomment if CocoaPods is added in future)
+# Pods/
+# Podfile.lock
+
+
+# -----------------------------------------------------------------------------
+# macOS System Files
+# -----------------------------------------------------------------------------
+
+# Finder metadata
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+
+# Spotlight index files
+.Spotlight-V100
+
+# Trashes
+._*
+.Trashes
+
+# Volume icon file
+.VolumeIcon.icns
+
+# Folder configuration file
+.fseventsd
+
+
+# -----------------------------------------------------------------------------
+# IDE — Editor Settings
+# -----------------------------------------------------------------------------
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains IDEs (AppCode, etc.)
+.idea/
+*.iml
+
+# Nova editor
+.nova/
+
+
+# -----------------------------------------------------------------------------
+# AI Coding Assistants
+# -----------------------------------------------------------------------------
+
+# Claude Code (Anthropic)
+.claude/
+
+# Cursor
+.cursor/
+
+# GitHub Copilot
+.copilot/
+
+# Aider
+.aider/
+.aider.chat.history.md
+.aider.tags.cache.v*/
+
+# Generic AI tool directories
+.ai/
+.llm/
+.llm-cache/
+ai-cache/
+
+# Other provider-specific directories
+.openai/
+.anthropic/
+.gpt/
+.chatgpt/
+
+
+# -----------------------------------------------------------------------------
+# Environment & Secrets
+# -----------------------------------------------------------------------------
+
+# Local environment variable files — never commit secrets
+.env
+.env.local
+.env.*.local
+.env.development
+.env.staging
+.env.production
+
+# API key files
+*.key
+*.pem
+*.p12
+*.mobileprovision
+*.provisionprofile
+
+# Google services configuration (if added later)
+GoogleService-Info.plist
+
+
+# -----------------------------------------------------------------------------
+# Miscellaneous
+# -----------------------------------------------------------------------------
+
+# macOS compressed archives
+*.zip
+*.tar.gz
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+contents.xcworkspacedata
